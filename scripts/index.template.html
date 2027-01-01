@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free AWS Practice Quiz: {{TOTAL}} Original Questions for 6 Exams</title>
+<meta name="description" content="Practice for CLF-C02, AIF-C01, SAA-C03, DVA-C03, SOA-C03 and DEA-C01 in your browser. {{TOTAL}} original questions with explanations. No signup.">
+<link rel="canonical" href="{{QUIZ}}">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Free AWS Practice Quiz">
+<meta property="og:description" content="{{TOTAL}} original questions with explanations for six AWS certifications. No signup.">
+<meta property="og:url" content="{{QUIZ}}">
+<meta property="og:image" content="{{QUIZ}}social-preview.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230b1e3b'/%3E%3Cpath d='M9 16.5l5 5 9-11' fill='none' stroke='%23f59e0b' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<style>
+:root{--bg:#f6f7fa;--card:#fff;--ink:#14213a;--mut:#56647d;--line:#d9dfea;--navy:#0b1e3b;--amber:#f59e0b;--link:#1d4ed8;--ok:#0f7a4d;--okbg:#e6f5ee;--bad:#b3261e;--badbg:#fdecea;--sel:#eef3fd;color-scheme:light}
+@media(prefers-color-scheme:dark){:root{--bg:#0a1424;--card:#121f35;--ink:#eaf0fb;--mut:#a5b3cb;--line:#2b3b58;--navy:#07101f;--link:#8fb4ff;--ok:#6fdba8;--okbg:#10352a;--bad:#ffb0a8;--badbg:#3f1d1f;--sel:#1b2d4d;color-scheme:dark}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:var(--link)}
+header{background:var(--navy);color:#fff}
+.in{max-width:760px;margin:0 auto;padding:0 16px}
+header .in{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:60px;flex-wrap:wrap}
+header a{color:#fff;text-decoration:none;font-weight:700}
+header a.gh{font-weight:500;font-size:15px;text-decoration:underline;text-underline-offset:3px}
+main{padding:28px 0 56px}
+h1{font-size:clamp(28px,6vw,42px);line-height:1.12;letter-spacing:-.02em;margin:0 0 12px;text-wrap:balance}
+h2{font-size:22px;line-height:1.3;margin:0 0 12px}
+p{margin:0 0 14px}
+.mut{color:var(--mut)}
+.sm{font-size:15px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;margin:20px 0}
+fieldset{border:0;margin:0 0 22px;padding:0;min-width:0}
+legend{font-weight:700;padding:0;margin-bottom:10px}
+.exams{display:grid;grid-template-columns:repeat(auto-fill,minmax(205px,1fr));gap:10px}
+.opt{display:block;position:relative}
+.opt input{position:absolute;opacity:0;width:100%;height:100%;margin:0;cursor:pointer}
+.opt span{display:block;border:1.5px solid var(--line);border-radius:10px;padding:11px 14px;height:100%}
+.opt b{display:block}
+.opt small{color:var(--mut);font-size:14px;line-height:1.35;display:block}
+.opt input:checked+span{border-color:var(--link);background:var(--sel);box-shadow:inset 0 0 0 1px var(--link)}
+.opt input:focus-visible+span,button:focus-visible,a:focus-visible,select:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(205px,1fr));gap:10px}
+select{font:inherit;width:100%;min-height:48px;padding:8px 12px;border:1.5px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink)}
+.btn{font:inherit;font-weight:700;min-height:48px;padding:11px 22px;border-radius:10px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;text-decoration:none;display:inline-block;text-align:center}
+.btn.p{background:var(--amber);border-color:var(--amber);color:#1f1400}
+.btn[disabled]{opacity:.5;cursor:not-allowed}
+.row{display:flex;gap:10px;flex-wrap:wrap}
+.top{display:flex;justify-content:space-between;gap:12px;font-size:15px;color:var(--mut);margin-bottom:8px;font-variant-numeric:tabular-nums}
+.bar{height:6px;background:var(--line);border-radius:3px;overflow:hidden;margin-bottom:20px}
+.bar i{display:block;height:100%;background:var(--amber);transition:width .2s}
+.q{font-size:20px;line-height:1.45;font-weight:600;margin:6px 0 18px}
+.ch{display:flex;gap:12px;width:100%;text-align:left;font:inherit;color:inherit;background:var(--card);border:1.5px solid var(--line);border-radius:10px;padding:12px 14px;margin:0 0 10px;min-height:48px;cursor:pointer}
+.ch b{flex:none;width:1.2em}
+.ch em{font-style:normal;font-weight:700;margin-left:auto;padding-left:8px;flex:none;font-size:15px}
+.ch[aria-pressed=true]{border-color:var(--link);background:var(--sel)}
+.ch.ok{border-color:var(--ok);background:var(--okbg)}.ch.ok em{color:var(--ok)}
+.ch.bad{border-color:var(--bad);background:var(--badbg)}.ch.bad em{color:var(--bad)}
+.ch:disabled{cursor:default;opacity:1;color:inherit}
+.why{border-top:1px solid var(--line);margin:18px 0;padding-top:16px}
+.score{font-size:54px;line-height:1;font-weight:800;letter-spacing:-.03em;margin:0 0 8px;font-variant-numeric:tabular-nums}
+.dom{display:grid;grid-template-columns:1fr auto;gap:2px 12px;margin:0 0 14px}
+.dom .bar{grid-column:1/-1;margin:4px 0 0}
+.dom .bar i{background:var(--link)}
+details{border-top:1px solid var(--line);padding:12px 0}
+summary{cursor:pointer;font-weight:600}
+footer{border-top:1px solid var(--line);padding:22px 0 40px;font-size:15px;color:var(--mut)}
+@media(hover:hover){.ch:not(:disabled):hover,.opt:hover span,.btn:not([disabled]):hover{border-color:var(--link)}.btn.p:not([disabled]):hover{border-color:var(--ink)}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header><div class="in"><a href="{{SITE}}">CloudExamPro</a><a class="gh" href="{{REPO}}">View on GitHub</a></div></header>
+<main><div class="in" id="app">
+<h1>Free AWS practice quiz</h1>
+<noscript><p>The quiz needs JavaScript. You can read all the questions and answers on <a href="{{REPO}}">GitHub</a>.</p></noscript>
+</div></main>
+<footer><div class="in"><p>Original questions, not taken from any AWS exam. This project is independent and is not affiliated with Amazon Web Services.</p><p>Free under CC BY-NC-SA 4.0. Found a mistake? <a href="{{REPO}}/issues/new/choose">Tell us on GitHub</a>.</p></div></footer>
+<script src="data.js"></script>
+<script>
+(function(){
+"use strict";
+var D=window.QUIZ,app=document.getElementById("app"),KEY="cep-quiz-missed",S=null,timer=null;
+function esc(t){return String(t).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+function load(){try{return JSON.parse(localStorage.getItem(KEY))||{}}catch(e){return{}}}
+function save(m){try{localStorage.setItem(KEY,JSON.stringify(m))}catch(e){}}
+var missed=load();
+function exam(s){return D.exams.filter(function(e){return e.slug===s})[0]}
+function pool(s){return D.questions.filter(function(q){return q.exam===s})}
+function shuffle(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1)),t=a[i];a[i]=a[j];a[j]=t}return a}
+function missedFor(s){return pool(s).filter(function(q){return missed[q.id]})}
+function stop(){clearInterval(timer);timer=null}
+function focusOn(sel){var e=app.querySelector(sel);if(e){e.setAttribute("tabindex","-1");e.focus({preventScroll:true})}window.scrollTo(0,0)}
+
+function home(first){
+  stop();S=null;
+  var cur=exam(location.hash.slice(1))?location.hash.slice(1):"saa-c03";
+  app.innerHTML='<h1>Free AWS practice quiz</h1><p class="mut">'+D.questions.length+' original questions for six certifications. Every answer is explained. No signup.</p>'+
+  '<form class="card" id="f"><fieldset><legend>Which exam are you taking?</legend><div class="exams">'+D.exams.map(function(e){
+    return '<label class="opt"><input type="radio" name="exam" value="'+e.slug+'"'+(e.slug===cur?" checked":"")+'><span><b>'+e.code+'</b><small>'+esc(e.name)+'</small></span></label>'}).join("")+
+  '</div></fieldset><fieldset><legend>How do you want to practice?</legend><div class="two">'+
+  '<label class="opt"><input type="radio" name="mode" value="study" checked><span><b>Study</b><small>See the explanation after each question</small></span></label>'+
+  '<label class="opt"><input type="radio" name="mode" value="timed"><span><b>Timed</b><small id="tl"></small></span></label></div></fieldset>'+
+  '<fieldset><legend><label for="set">Questions</label></legend><select id="set"></select></fieldset>'+
+  '<button class="btn p" type="submit">Start quiz</button></form>';
+  var f=document.getElementById("f"),sel=document.getElementById("set");
+  function fill(){
+    var s=f.exam.value,e=exam(s),m=missedFor(s).length,n=pool(s).length;
+    sel.innerHTML='<option value="all">All '+n+' questions</option>'+(m?'<option value="missed">Only the '+m+' you missed before</option>':"")+
+      e.domains.map(function(d,i){var c=pool(s).filter(function(q){return q.domain===i+1}).length;return '<option value="'+(i+1)+'">'+esc(d[0])+" ("+c+")</option>"}).join("");
+    lim();
+  }
+  function chosen(){var s=f.exam.value,v=sel.value;return v==="all"?pool(s):v==="missed"?missedFor(s):pool(s).filter(function(q){return q.domain===+v})}
+  function lim(){var e=exam(f.exam.value);document.getElementById("tl").textContent=Math.round(chosen().length*e.time/65)+" minutes, same pace as the exam"}
+  f.addEventListener("change",function(ev){if(ev.target.name==="exam"){try{history.replaceState(null,"","#"+f.exam.value)}catch(x){}fill()}else lim()});
+  f.addEventListener("submit",function(ev){ev.preventDefault();start(f.exam.value,chosen(),f.mode.value)});
+  fill();if(!first)focusOn("h1");
+}
+
+function start(slug,qs,mode){
+  stop();var e=exam(slug);
+  S={e:e,qs:shuffle(qs),mode:mode,i:0,ans:{},end:0};
+  if(mode==="timed"){S.end=Date.now()+Math.round(qs.length*e.time/65)*60000;timer=setInterval(tick,500)}
+  show();
+}
+function left(){var s=Math.max(0,Math.ceil((S.end-Date.now())/1000));return Math.floor(s/60)+":"+("0"+s%60).slice(-2)}
+function tick(){if(Date.now()>=S.end){results(true);return}var t=document.getElementById("clock");if(t)t.textContent=left()}
+
+function show(){
+  var q=S.qs[S.i],n=S.qs.length,a=S.ans[q.id],done=S.mode==="study"&&a!==undefined,last=S.i===n-1;
+  app.innerHTML='<div class="top"><span>'+S.e.code+" · Question "+(S.i+1)+" of "+n+"</span>"+(S.mode==="timed"?'<span>Time left <span id="clock">'+left()+"</span></span>":"")+'</div>'+
+  '<div class="bar" aria-hidden="true"><i style="width:'+Math.round((S.i+(a!==undefined?1:0))/n*100)+'%"></i></div>'+
+  '<p class="mut sm">'+esc(S.e.domains[q.domain-1][0])+'</p><h2 class="q">'+esc(q.question)+'</h2><div role="group" aria-label="Answers">'+
+  q.choices.map(function(c,j){var cl="",tag="";if(done){if(j===q.answer){cl=" ok";tag="Correct"}else if(j===a){cl=" bad";tag="Your answer"}}
+    return '<button type="button" class="ch'+cl+'" data-j="'+j+'" aria-pressed="'+(a===j)+'"'+(done?" disabled":"")+'><b>'+"ABCD"[j]+'</b><span>'+esc(c)+"</span>"+(tag?"<em>"+tag+"</em>":"")+"</button>"}).join("")+'</div>'+
+  '<div aria-live="polite">'+(done?'<div class="why" id="why"><h2>'+(a===q.answer?"Correct":"Not quite")+'</h2><p>'+esc(q.explanation)+"</p></div>":"")+'</div>'+
+  '<div class="row">'+(S.mode==="timed"&&S.i?'<button class="btn" id="back" type="button">Back</button>':"")+
+  '<button class="btn p" id="next" type="button"'+(S.mode==="study"&&!done?" disabled":"")+'>'+(last?"See results":"Next question")+'</button>'+
+  '<button class="btn" id="quit" type="button">End quiz</button></div>';
+  app.querySelectorAll(".ch").forEach(function(b){b.onclick=function(){pick(+b.dataset.j)}});
+  document.getElementById("next").onclick=next;
+  document.getElementById("quit").onclick=function(){Object.keys(S.ans).length?results(false):home()};
+  var bk=document.getElementById("back");if(bk)bk.onclick=function(){S.i--;show();focusOn(".q")};
+}
+function pick(j){
+  var q=S.qs[S.i];if(S.mode==="study"&&S.ans[q.id]!==undefined)return;
+  S.ans[q.id]=j;show();
+  if(S.mode==="study")document.getElementById("next").focus({preventScroll:true});
+  else app.querySelector('.ch[data-j="'+j+'"]').focus({preventScroll:true});
+}
+function next(){if(S.i===S.qs.length-1){results(false);return}S.i++;show();focusOn(".q")}
+
+function results(out){
+  stop();
+  var timed=S.mode==="timed",list=timed?S.qs:S.qs.filter(function(q){return S.ans[q.id]!==undefined}),e=S.e;
+  var right=list.filter(function(q){return S.ans[q.id]===q.answer}),pct=list.length?Math.round(right.length/list.length*100):0;
+  list.forEach(function(q){if(S.ans[q.id]===q.answer)delete missed[q.id];else missed[q.id]=1});save(missed);
+  var wrong=list.filter(function(q){return S.ans[q.id]!==q.answer});
+  var doms=e.domains.map(function(d,i){var t=list.filter(function(q){return q.domain===i+1}),r=t.filter(function(q){return S.ans[q.id]===q.answer}).length;
+    return t.length?'<div class="dom"><span>'+esc(d[0])+"</span><b>"+r+" of "+t.length+'</b><div class="bar" aria-hidden="true"><i style="width:'+Math.round(r/t.length*100)+'%"></i></div></div>':""}).join("");
+  var text="I got "+right.length+" of "+list.length+" on the free "+e.code+" practice quiz. Try it: "+D.quiz+"#"+e.slug;
+  app.innerHTML='<h1>'+(out?"Time is up":"Your "+e.code+" results")+'</h1><div class="card"><p class="score">'+right.length+" of "+list.length+'</p><p class="mut">'+pct+"% correct. This is a short practice set, so use it to choose what to study next. It doesn't predict your AWS score.</p>"+doms+
+  '<div class="row">'+(wrong.length?'<button class="btn p" id="again" type="button">Retry '+(wrong.length===1?"the 1 you missed":"the "+wrong.length+" you missed")+"</button>":"")+
+  '<button class="btn" id="new" type="button">New quiz</button><button class="btn" id="share" type="button">Copy my result</button></div><p class="sm mut" id="msg" role="status" style="margin:10px 0 0"></p></div>'+
+  '<div class="card"><h2>Ready for new questions?</h2><p>Take a free 25-question '+e.code+' exam with a timer and a score for each domain. No signup.</p><div class="row"><a class="btn'+(wrong.length?"":" p")+'" href="'+esc(e.free)+'">Take the free '+e.code+' exam</a><a class="btn" href="'+esc(e.cheat)+'">Open the cheat sheet</a></div></div>'+
+  (wrong.length?'<div class="card"><h2>Review what you missed</h2>'+wrong.map(function(q){var a=S.ans[q.id];
+    return "<details><summary>"+esc(q.question)+'</summary><p style="margin-top:10px"><b>Answer:</b> '+esc(q.choices[q.answer])+"<br><b>You chose:</b> "+(a===undefined?"No answer":esc(q.choices[a]))+"</p><p>"+esc(q.explanation)+"</p></details>"}).join("")+"</div>":"");
+  var ag=document.getElementById("again");if(ag)ag.onclick=function(){start(e.slug,wrong,"study")};
+  document.getElementById("new").onclick=function(){home()};
+  document.getElementById("share").onclick=function(){
+    var m=document.getElementById("msg"),no=function(){m.textContent="Copy this: "+text};
+    if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(text).then(function(){m.textContent="Copied. Paste it anywhere."},no);else no()};
+  focusOn("h1");
+}
+document.addEventListener("keydown",function(ev){
+  if(!S||!document.getElementById("next")||ev.ctrlKey||ev.metaKey||ev.altKey)return;
+  var j="abcd".indexOf(ev.key.toLowerCase());if(j<0)j="1234".indexOf(ev.key);
+  if(ev.key.length===1&&j>=0){ev.preventDefault();pick(j)}
+});
+window.addEventListener("hashchange",function(){if(!S)home(true)});
+home(true);
+})();
+</script>
+</body>
+</html>
