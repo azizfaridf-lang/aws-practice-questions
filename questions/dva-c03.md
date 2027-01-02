@@ -1,6 +1,6 @@
-# DVA-C03 practice questions: AWS Certified Developer – Associate
+# AWS Certified Developer – Associate Practice Questions (DVA-C03)
 
-20 original questions with explanations. Pick an answer before you open the solution.
+20 original DVA-C03 questions with explanations. Pick an answer before you open the solution.
 
 [Take these as an interactive quiz](https://azizfaridf-lang.github.io/aws-practice-questions/#dva-c03) · [Official exam guide](https://docs.aws.amazon.com/aws-certification/latest/developer-associate-03/developer-associate-03.html) · [All exams](../README.md)
 
@@ -382,9 +382,9 @@ Stage caching returns stored responses for a set time. Validation and usage plan
 
 ## Keep going
 
-- [Free timed DVA-C03 exam: 25 more questions, no signup](https://cloudexampro.com/aws-certified-developer-associate-dva-c03-free-exam/?utm_source=github&utm_medium=referral&utm_campaign=aws_practice_repo)
-- [DVA-C03 cheat sheet](https://cloudexampro.com/aws-dva-c03-cheat-sheet/?utm_source=github&utm_medium=referral&utm_campaign=aws_practice_repo)
-- [DVA-C03 study guide](https://cloudexampro.com/dva-c03-study-guide/?utm_source=github&utm_medium=referral&utm_campaign=aws_practice_repo)
+- [Free AWS Developer – Associate practice exam (DVA-C03): 25 more questions, timed, no signup](https://cloudexampro.com/aws-certified-developer-associate-dva-c03-free-exam/?utm_source=github&utm_medium=referral&utm_campaign=aws_practice_repo)
+- [AWS Developer – Associate cheat sheet (DVA-C03)](https://cloudexampro.com/aws-dva-c03-cheat-sheet/?utm_source=github&utm_medium=referral&utm_campaign=aws_practice_repo)
+- [AWS Developer – Associate study guide (DVA-C03)](https://cloudexampro.com/dva-c03-study-guide/?utm_source=github&utm_medium=referral&utm_campaign=aws_practice_repo)
 - [Service comparisons](../study/service-comparisons.md)
 
 Found a mistake? [Open an issue](https://github.com/azizfaridf-lang/aws-practice-questions/issues/new/choose).

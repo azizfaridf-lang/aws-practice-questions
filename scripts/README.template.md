@@ -1,6 +1,6 @@
 ![Free AWS practice questions for six certifications](assets/social-preview.png)
 
-# Free AWS Certification Practice Questions
+# Free AWS Certification Practice Exam Questions
 
 {{TOTAL}} original practice questions for six AWS certifications, each with an explanation of why the answer is right and the tempting options are wrong. Updated for 2027.
 
@@ -36,6 +36,7 @@ Healthy instances in the surviving zone keep serving traffic, and Auto Scaling r
 
 - **[AWS services closed to new customers](study/aws-service-changes.md)**: your notes may still teach them. Check this before you study.
 - **[Service comparisons](study/service-comparisons.md)**: the one clue that separates look-alike services, such as SQS, SNS and EventBridge.
+- **[SAA-C03 architecture drills](https://github.com/azizfaridf-lang/aws-saa-c03-architecture-drills)**: a separate five-minute exercise where one small change flips the right answer.
 - **[Flashcards](study/flashcards.csv)**: all {{TOTAL}} questions as an Anki import file.
 - **[Four-week study plan](study/study-plan.md)**: a checklist you can copy into your own fork.
 - **[Error log](study/error-log.md)**: find out why you miss questions, not just which ones.

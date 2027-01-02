@@ -28,8 +28,8 @@ def site(path):
 # 1. One Markdown page per exam
 for e in data["exams"]:
     qs = [q for q in data["questions"] if q["exam"] == e["slug"]]
-    out = [f"# {e['code']} practice questions: AWS Certified {e['name']}", "",
-           f"{len(qs)} original questions with explanations. Pick an answer before you open the solution.", "",
+    out = [f"# AWS Certified {e['name']} Practice Questions ({e['code']})", "",
+           f"{len(qs)} original {e['code']} questions with explanations. Pick an answer before you open the solution.", "",
            f"[Take these as an interactive quiz]({QUIZ}#{e['slug']}) · [Official exam guide]({e['guide']}) · [All exams](../README.md)", "",
            "| Exam fact | Value |", "| --- | --- |",
            "| Questions | 65 (50 scored, 15 unscored) |",
@@ -46,9 +46,9 @@ for e in data["exams"]:
             out += ["", "<details>", "<summary>Show answer</summary>", "",
                     f"**{'ABCD'[a]}. {q['choices'][a]}**", "", q["explanation"], "", "</details>", ""]
     out += ["---", "", "## Keep going", "",
-            f"- [Free timed {e['code']} exam: 25 more questions, no signup]({site(e['free'])})",
-            f"- [{e['code']} cheat sheet]({site(e['cheat'])})",
-            f"- [{e['code']} study guide]({site(e['study'])})",
+            f"- [Free AWS {e['name']} practice exam ({e['code']}): 25 more questions, timed, no signup]({site(e['free'])})",
+            f"- [AWS {e['name']} cheat sheet ({e['code']})]({site(e['cheat'])})",
+            f"- [AWS {e['name']} study guide ({e['code']})]({site(e['study'])})",
             "- [Service comparisons](../study/service-comparisons.md)", "",
             "Found a mistake? [Open an issue](" + REPO + "/issues/new/choose).", ""]
     (ROOT / "questions" / f"{e['slug']}.md").write_text("\n".join(out), encoding="utf-8")
@@ -72,9 +72,9 @@ with (ROOT / "study/flashcards.csv").open("w", newline="", encoding="utf-8") as 
 rows = []
 for e in data["exams"]:
     n = sum(q["exam"] == e["slug"] for q in data["questions"])
-    rows.append(f"| **{e['code']}** {e['name']} | [{n} questions](questions/{e['slug']}.md) | "
-                f"[Start quiz]({QUIZ}#{e['slug']}) | [Cheat sheet]({site(e['cheat'])}) | "
-                f"[25-question timed exam]({site(e['free'])}) |")
+    rows.append(f"| **AWS Certified {e['name']}** ({e['code']}) | [{n} questions](questions/{e['slug']}.md) | "
+                f"[Start quiz]({QUIZ}#{e['slug']}) | [{e['code']} cheat sheet]({site(e['cheat'])}) | "
+                f"[Free {e['code']} practice exam]({site(e['free'])}) |")
 subs = {"{{TOTAL}}": str(len(data["questions"])), "{{EXAM_TABLE}}": "\n".join(rows), "{{QUIZ}}": QUIZ, "{{REPO}}": REPO,
         "{{SITE}}": site("/"), "{{PLAN}}": site("/aws-exam-recovery-plan/")}
 for src, dst in (("scripts/README.template.md", "README.md"), ("scripts/index.template.html", "docs/index.html")):

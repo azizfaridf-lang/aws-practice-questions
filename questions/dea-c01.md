@@ -1,6 +1,6 @@
-# DEA-C01 practice questions: AWS Certified Data Engineer – Associate
+# AWS Certified Data Engineer – Associate Practice Questions (DEA-C01)
 
-20 original questions with explanations. Pick an answer before you open the solution.
+20 original DEA-C01 questions with explanations. Pick an answer before you open the solution.
 
 [Take these as an interactive quiz](https://azizfaridf-lang.github.io/aws-practice-questions/#dea-c01) · [Official exam guide](https://docs.aws.amazon.com/aws-certification/latest/data-engineer-associate-01/data-engineer-associate-01.html) · [All exams](../README.md)
 
@@ -382,9 +382,9 @@ Redshift can issue temporary database credentials based on IAM permissions, so t
 
 ## Keep going
 
-- [Free timed DEA-C01 exam: 25 more questions, no signup](https://cloudexampro.com/aws-certified-data-engineer-associate-dea-c01-free-exam/?utm_source=github&utm_medium=referral&utm_campaign=aws_practice_repo)
-- [DEA-C01 cheat sheet](https://cloudexampro.com/aws-dea-c01-cheat-sheet/?utm_source=github&utm_medium=referral&utm_campaign=aws_practice_repo)
-- [DEA-C01 study guide](https://cloudexampro.com/aws-data-engineer-dea-c01-guide/?utm_source=github&utm_medium=referral&utm_campaign=aws_practice_repo)
+- [Free AWS Data Engineer – Associate practice exam (DEA-C01): 25 more questions, timed, no signup](https://cloudexampro.com/aws-certified-data-engineer-associate-dea-c01-free-exam/?utm_source=github&utm_medium=referral&utm_campaign=aws_practice_repo)
+- [AWS Data Engineer – Associate cheat sheet (DEA-C01)](https://cloudexampro.com/aws-dea-c01-cheat-sheet/?utm_source=github&utm_medium=referral&utm_campaign=aws_practice_repo)
+- [AWS Data Engineer – Associate study guide (DEA-C01)](https://cloudexampro.com/aws-data-engineer-dea-c01-guide/?utm_source=github&utm_medium=referral&utm_campaign=aws_practice_repo)
 - [Service comparisons](../study/service-comparisons.md)
 
 Found a mistake? [Open an issue](https://github.com/azizfaridf-lang/aws-practice-questions/issues/new/choose).

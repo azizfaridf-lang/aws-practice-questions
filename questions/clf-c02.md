@@ -1,6 +1,6 @@
-# CLF-C02 practice questions: AWS Certified Cloud Practitioner
+# AWS Certified Cloud Practitioner Practice Questions (CLF-C02)
 
-20 original questions with explanations. Pick an answer before you open the solution.
+20 original CLF-C02 questions with explanations. Pick an answer before you open the solution.
 
 [Take these as an interactive quiz](https://azizfaridf-lang.github.io/aws-practice-questions/#clf-c02) · [Official exam guide](https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html) · [All exams](../README.md)
 
@@ -382,9 +382,9 @@ Spot uses spare capacity at a large discount, and AWS can reclaim it. That suits
 
 ## Keep going
 
-- [Free timed CLF-C02 exam: 25 more questions, no signup](https://cloudexampro.com/aws-certified-cloud-practitioner-clf-c02/?utm_source=github&utm_medium=referral&utm_campaign=aws_practice_repo)
-- [CLF-C02 cheat sheet](https://cloudexampro.com/aws-clf-c02-cheat-sheet/?utm_source=github&utm_medium=referral&utm_campaign=aws_practice_repo)
-- [CLF-C02 study guide](https://cloudexampro.com/clf-c02-study-guide/?utm_source=github&utm_medium=referral&utm_campaign=aws_practice_repo)
+- [Free AWS Cloud Practitioner practice exam (CLF-C02): 25 more questions, timed, no signup](https://cloudexampro.com/aws-certified-cloud-practitioner-clf-c02/?utm_source=github&utm_medium=referral&utm_campaign=aws_practice_repo)
+- [AWS Cloud Practitioner cheat sheet (CLF-C02)](https://cloudexampro.com/aws-clf-c02-cheat-sheet/?utm_source=github&utm_medium=referral&utm_campaign=aws_practice_repo)
+- [AWS Cloud Practitioner study guide (CLF-C02)](https://cloudexampro.com/clf-c02-study-guide/?utm_source=github&utm_medium=referral&utm_campaign=aws_practice_repo)
 - [Service comparisons](../study/service-comparisons.md)
 
 Found a mistake? [Open an issue](https://github.com/azizfaridf-lang/aws-practice-questions/issues/new/choose).

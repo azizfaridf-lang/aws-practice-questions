@@ -1,6 +1,6 @@
-# AIF-C01 practice questions: AWS Certified AI Practitioner
+# AWS Certified AI Practitioner Practice Questions (AIF-C01)
 
-20 original questions with explanations. Pick an answer before you open the solution.
+20 original AIF-C01 questions with explanations. Pick an answer before you open the solution.
 
 [Take these as an interactive quiz](https://azizfaridf-lang.github.io/aws-practice-questions/#aif-c01) · [Official exam guide](https://docs.aws.amazon.com/aws-certification/latest/ai-practitioner-01/ai-practitioner-01.html) · [All exams](../README.md)
 
@@ -384,9 +384,9 @@ An interface endpoint keeps the traffic between the VPC and Bedrock on the AWS n
 
 ## Keep going
 
-- [Free timed AIF-C01 exam: 25 more questions, no signup](https://cloudexampro.com/aws-certified-ai-practitioner-aif-c01-free-exam/?utm_source=github&utm_medium=referral&utm_campaign=aws_practice_repo)
-- [AIF-C01 cheat sheet](https://cloudexampro.com/aws-certified-ai-practitioner-aif-c01-cheat-sheet/?utm_source=github&utm_medium=referral&utm_campaign=aws_practice_repo)
-- [AIF-C01 study guide](https://cloudexampro.com/aif-c01-e-book/?utm_source=github&utm_medium=referral&utm_campaign=aws_practice_repo)
+- [Free AWS AI Practitioner practice exam (AIF-C01): 25 more questions, timed, no signup](https://cloudexampro.com/aws-certified-ai-practitioner-aif-c01-free-exam/?utm_source=github&utm_medium=referral&utm_campaign=aws_practice_repo)
+- [AWS AI Practitioner cheat sheet (AIF-C01)](https://cloudexampro.com/aws-certified-ai-practitioner-aif-c01-cheat-sheet/?utm_source=github&utm_medium=referral&utm_campaign=aws_practice_repo)
+- [AWS AI Practitioner study guide (AIF-C01)](https://cloudexampro.com/aif-c01-e-book/?utm_source=github&utm_medium=referral&utm_campaign=aws_practice_repo)
 - [Service comparisons](../study/service-comparisons.md)
 
 Found a mistake? [Open an issue](https://github.com/azizfaridf-lang/aws-practice-questions/issues/new/choose).

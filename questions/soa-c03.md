@@ -1,6 +1,6 @@
-# SOA-C03 practice questions: AWS Certified CloudOps Engineer – Associate
+# AWS Certified CloudOps Engineer – Associate Practice Questions (SOA-C03)
 
-20 original questions with explanations. Pick an answer before you open the solution.
+20 original SOA-C03 questions with explanations. Pick an answer before you open the solution.
 
 [Take these as an interactive quiz](https://azizfaridf-lang.github.io/aws-practice-questions/#soa-c03) · [Official exam guide](https://docs.aws.amazon.com/aws-certification/latest/sysops-administrator-associate-03/sysops-administrator-associate-03.html) · [All exams](../README.md)
 
@@ -384,9 +384,9 @@ An inbound endpoint lets on-premises DNS servers forward queries into the VPC. A
 
 ## Keep going
 
-- [Free timed SOA-C03 exam: 25 more questions, no signup](https://cloudexampro.com/aws-certified-cloudops-engineer-associate-soa-c03-free-exam/?utm_source=github&utm_medium=referral&utm_campaign=aws_practice_repo)
-- [SOA-C03 cheat sheet](https://cloudexampro.com/aws-soa-c03-cheat-sheet/?utm_source=github&utm_medium=referral&utm_campaign=aws_practice_repo)
-- [SOA-C03 study guide](https://cloudexampro.com/soa-c03-study-guide/?utm_source=github&utm_medium=referral&utm_campaign=aws_practice_repo)
+- [Free AWS CloudOps Engineer – Associate practice exam (SOA-C03): 25 more questions, timed, no signup](https://cloudexampro.com/aws-certified-cloudops-engineer-associate-soa-c03-free-exam/?utm_source=github&utm_medium=referral&utm_campaign=aws_practice_repo)
+- [AWS CloudOps Engineer – Associate cheat sheet (SOA-C03)](https://cloudexampro.com/aws-soa-c03-cheat-sheet/?utm_source=github&utm_medium=referral&utm_campaign=aws_practice_repo)
+- [AWS CloudOps Engineer – Associate study guide (SOA-C03)](https://cloudexampro.com/soa-c03-study-guide/?utm_source=github&utm_medium=referral&utm_campaign=aws_practice_repo)
 - [Service comparisons](../study/service-comparisons.md)
 
 Found a mistake? [Open an issue](https://github.com/azizfaridf-lang/aws-practice-questions/issues/new/choose).
